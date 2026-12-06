@@ -19,9 +19,10 @@ Je cherche une **alternance dans le jeu mobile**.
 
 | Projet | En bref | Techno |
 | --- | --- | --- |
-| **SurviveHUD** *(bientôt en ligne)* | Toute l'interface d'un FPS de survie : HUD, inventaire, boussole, messages. | Unity 6, uGUI |
-| **DioramaShaders** *(bientôt en ligne)* | Eau, fog of war, éclairage custom et diorama avec cycle jour/nuit. | Shader Graph, HLSL |
-| **HeroQuest** *(bientôt en ligne)* | Adaptation numérique d'un jeu de plateau : architecture data-driven, sauvegardes, replays, 325 tests. | Unity, C# |
+| [**SurviveHUD**](https://github.com/Okapi-14/SurviveHUD) | Toute l'interface d'un FPS de survie : HUD, inventaire, boussole vers le refuge, messages. | Unity 6, uGUI |
+| [**Diorama Shaders**](https://github.com/Okapi-14/DioramaShaders) | Diorama avec eau (vagues de Gerstner), ciel, nuages, brouillard et cycle jour/nuit. | Shader Graph, HLSL |
+| **HeroQuest, adaptation digitale** *(projet de groupe, dépôt privé)* | Adaptation numérique du jeu de plateau : 14 quêtes, architecture data-driven, replays, 325 tests. | Unity, C# |
+| [**Fuji Engine**](https://github.com/Okapi-14/MoteurAudio) | Petit moteur audio : mixer FMOD dans une interface Dear ImGui. | C++20, FMOD, ImGui |
 | [**Catch the Treasure (version d'origine)**](https://github.com/Okapi-14/Projet_Encap) | Le premier Catch the Treasure, en 1re année. | C++, SFML |
 
 ## 🧰 Outils
