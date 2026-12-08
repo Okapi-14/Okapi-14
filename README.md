@@ -1,7 +1,7 @@
 # Salut, moi c'est Antoine 👋
 
 **Game Developer** orienté gameplay, en école de jeu vidéo depuis 2024.
-Je cherche une **alternance dans le jeu mobile**.
+Je cherche une **alternance en studio de jeu vidéo** et je fais des jeux auxquels j'ai envie de jouer.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-okapi--14.github.io-FFE11A?logo=githubpages&logoColor=black)](https://okapi-14.github.io)
 [![itch.io](https://img.shields.io/badge/itch.io-okapioff-FA5C5C?logo=itchdotio&logoColor=white)](https://okapioff.itch.io)
