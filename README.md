@@ -15,7 +15,7 @@ Je cherche une **alternance dans le jeu mobile**.
 | --- | --- | --- |
 | [**Blade Rush**](https://github.com/Okapi-14/Runner) | Endless runner 3D sur 3 couloirs, avec combat à l'épée et parry au bon timing. Swipes et tap. | Unity 6, C# |
 | [**Catch the Treasure**](https://github.com/Okapi-14/Catch-the-Treasure) | Jeu d'infiltration vertical : vole le trésor et fuis le navire sans te faire attraper. 3 niveaux, APK Android. | Unity 6, C# |
-| **Greyvine** *(en cours)* | Shooter de survie mobile en 3D low-poly, ambiance post-apo. Remake de mon shooter SFML de 1re année. | Unity 6, C# |
+| [**Greyvine**](https://github.com/Okapi-14/Greyvine) *(en cours)* | Shooter de survie mobile en 3D low-poly, ambiance post-apo. Remake de mon shooter SFML de 1re année. | Unity 6, C# |
 
 ## 🛠️ Autres projets
 
